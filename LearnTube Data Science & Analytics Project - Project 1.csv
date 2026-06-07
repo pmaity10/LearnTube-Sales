@@ -1,0 +1,101 @@
+Order ID,Order Date,Customer ID,Product ID,Quantity,Unit Price,Total Sales,Region,Customer Name,Email,Phone,Join Date,Age,Gender,Product Name,Category,Stock Quantity,Unit Price3
+1001,45306,C001,P001,2,25,50,North,John Doe,john@example.com,123-456-7890,45078,28,Male,Wireless Mouse,Electronics,50,25
+1007,45315,C002,P001,2,25,50,South,Jane Smith,jane@example.com,123-456-7891,45092,32,Female,Wireless Mouse,Electronics,50,25
+1003,45311,C003,P001,1,25,25,East,Alex Johnson,alex@example.com,123-456-7892,45117,24,Male,Wireless Mouse,Electronics,50,25
+1012,45321,C009,P001,4,25,100,North,Robert Anderson,robert@example.com,123-456-7898,45189,34,Male,Wireless Mouse,Electronics,50,25
+1017,45327,C014,P001,1,25,25,North,Isabella Lewis,isabella@example.com,123-456-7903,45214,28,Female,Wireless Mouse,Electronics,50,25
+1022,45332,C019,P001,3,25,75,East,Jackson Hill,jackson@example.com,123-456-7908,45240,36,Male,Wireless Mouse,Electronics,50,25
+1027,45337,C024,P001,4,25,100,West,Ella Campbell,ella@example.com,123-456-7913,45265,26,Female,Wireless Mouse,Electronics,50,25
+1032,45342,C029,P001,2,25,50,South,Jacob Wood,jacob@example.com,123-456-7918,45290,39,Male,Wireless Mouse,Electronics,50,25
+1037,45347,C034,P001,2,25,50,East,Grace Bennett,grace@example.com,123-456-7923,45311,26,Female,Wireless Mouse,Electronics,50,25
+1042,45352,C039,P001,3,25,75,North,Matthew Rogers,matt@example.com,123-456-7928,45337,28,Male,Wireless Mouse,Electronics,50,25
+1047,45357,C044,P001,1,25,25,West,Aubrey Bailey,aubrey@example.com,123-456-7933,45361,26,Female,Wireless Mouse,Electronics,50,25
+1052,45362,C049,P001,2,25,50,South,Luke Foster,luke@example.com,123-456-7938,45383,35,Male,Wireless Mouse,Electronics,50,25
+1057,45367,C054,P001,5,25,125,East,Bella Murphy,bella@example.com,123-456-7943,45407,25,Female,Wireless Mouse,Electronics,50,25
+1062,45372,C059,P001,4,25,100,North,Connor Sanders,connor@example.com,123-456-7948,45432,31,Male,Wireless Mouse,Electronics,50,25
+1067,45377,C064,P001,1,25,25,West,Nora Gray,norag@example.com,123-456-7953,45458,26,Female,Wireless Mouse,Electronics,50,25
+1072,45382,C069,P001,6,25,150,South,Aaron Brooks,aaron@example.com,123-456-7958,45483,29,Male,Wireless Mouse,Electronics,50,25
+1077,45387,C074,P001,4,25,100,East,Hailey Alexander,hailey@example.com,123-456-7963,45509,27,Female,Wireless Mouse,Electronics,50,25
+1082,45392,C079,P001,1,25,25,North,Brooks Brooks,brooks@example.com,123-456-7968,45536,29,Male,Wireless Mouse,Electronics,50,25
+1087,45397,C084,P001,2,25,50,West,Claire Sanders,claire@example.com,123-456-7973,45560,24,Female,Wireless Mouse,Electronics,50,25
+1092,45402,C089,P001,5,25,125,South,Asher Gonzales,asher@example.com,123-456-7978,45585,30,Male,Wireless Mouse,Electronics,50,25
+1097,45407,C094,P001,4,25,100,East,Keira Powell,keira@example.com,123-456-7983,45611,31,Female,Wireless Mouse,Electronics,50,25
+1004,45312,C001,P003,3,10,30,North,John Doe,john@example.com,123-456-7890,45078,28,Male,Bluetooth Speaker,Electronics,20,10
+1009,45317,C007,P003,6,10,60,West,David Lee,david@example.com,123-456-7896,45170,40,Male,Bluetooth Speaker,Electronics,20,10
+1014,45324,C011,P003,2,10,20,West,James Harris,james@example.com,123-456-7900,45199,29,Male,Bluetooth Speaker,Electronics,20,10
+1018,45328,C015,P003,6,10,60,West,Ethan Young,ethan@example.com,123-456-7904,45219,32,Male,Bluetooth Speaker,Electronics,20,10
+1024,45334,C021,P003,5,10,50,South,Lucas Green,lucas@example.com,123-456-7910,45250,28,Male,Bluetooth Speaker,Electronics,20,10
+1028,45338,C025,P003,1,10,10,South,Mason Rivera,mason@example.com,123-456-7914,45270,27,Male,Bluetooth Speaker,Electronics,20,10
+1034,45344,C031,P003,6,10,60,North,Logan Morris,logan@example.com,123-456-7920,45296,32,Male,Bluetooth Speaker,Electronics,20,10
+1038,45348,C035,P003,3,10,30,North,Daniel Carter,daniel@example.com,123-456-7924,45316,34,Male,Bluetooth Speaker,Electronics,20,10
+1044,45354,C041,P003,5,10,50,South,Samuel Brooks,samuel@example.com,123-456-7930,45347,40,Male,Bluetooth Speaker,Electronics,20,10
+1048,45358,C045,P003,4,10,40,South,Sebastian Diaz,sebastian@example.com,123-456-7934,45366,33,Male,Bluetooth Speaker,Electronics,20,10
+1054,45364,C051,P003,1,10,10,North,Dylan Peterson,dylan@example.com,123-456-7940,45392,27,Male,Bluetooth Speaker,Electronics,20,10
+1058,45368,C055,P003,4,10,40,North,Hunter Howard,hunter@example.com,123-456-7944,45413,36,Male,Bluetooth Speaker,Electronics,20,10
+1064,45374,C061,P003,6,10,60,South,Carson Wood,carson@example.com,123-456-7950,45444,34,Male,Bluetooth Speaker,Electronics,20,10
+1068,45378,C065,P003,4,10,40,South,Oliver Perry,oliver@example.com,123-456-7954,45463,32,Male,Bluetooth Speaker,Electronics,20,10
+1074,45384,C071,P003,3,10,30,North,Roman Coleman,roman@example.com,123-456-7960,45493,31,Male,Bluetooth Speaker,Electronics,20,10
+1078,45388,C075,P003,5,10,50,North,Weston Stone,weston@example.com,123-456-7964,45514,33,Male,Bluetooth Speaker,Electronics,20,10
+1084,45394,C081,P003,2,10,20,South,Blake Kelly,blake@example.com,123-456-7970,45545,36,Male,Bluetooth Speaker,Electronics,20,10
+1088,45398,C085,P003,1,10,10,South,Camden Peterson,camden@example.com,123-456-7974,45566,33,Male,Bluetooth Speaker,Electronics,20,10
+1094,45404,C091,P003,1,10,10,North,Ace Butler,ace@example.com,123-456-7980,45597,32,Male,Bluetooth Speaker,Electronics,20,10
+1098,45408,C095,P003,5,10,50,North,Thomas Morris,thomas@example.com,123-456-7984,45616,35,Male,Bluetooth Speaker,Electronics,20,10
+1002,45308,C002,P002,1,15,15,South,Jane Smith,jane@example.com,123-456-7891,45092,32,Female,USB Keyboard,Electronics,30,15
+1006,45314,C005,P002,4,15,60,East,Michael Brown,michael@example.com,123-456-7894,45143,35,Male,USB Keyboard,Electronics,30,15
+1011,45320,C008,P002,3,15,45,South,Laura Martinez,laura@example.com,123-456-7897,45179,27,Female,USB Keyboard,Electronics,30,15
+1016,45326,C013,P002,3,15,45,East,William Walker,william@example.com,123-456-7902,45209,33,Male,USB Keyboard,Electronics,30,15
+1021,45331,C018,P002,1,15,15,North,Ava Lopez,ava@example.com,123-456-7907,45235,22,Female,USB Keyboard,Electronics,30,15
+1026,45336,C023,P002,2,15,30,North,Benjamin Baker,benjamin@example.com,123-456-7912,45260,34,Male,USB Keyboard,Electronics,30,15
+1031,45341,C028,P002,3,15,45,West,Zoe Sanchez,zoe@example.com,123-456-7917,45285,25,Female,USB Keyboard,Electronics,30,15
+1036,45346,C033,P002,5,15,75,South,Henry Phillips,henry@example.com,123-456-7922,45306,35,Male,USB Keyboard,Electronics,30,15
+1041,45351,C038,P002,4,15,60,East,Chloe Perez,chloe@example.com,123-456-7927,45332,24,Female,USB Keyboard,Electronics,30,15
+1046,45356,C043,P002,6,15,90,North,Joseph Kelly,joseph@example.com,123-456-7932,45356,34,Male,USB Keyboard,Electronics,30,15
+1051,45361,C048,P002,5,15,75,West,Natalie Hughes,natalie@example.com,123-456-7937,45381,31,Female,USB Keyboard,Electronics,30,15
+1056,45366,C053,P002,3,15,45,South,Wyatt Ross,wyatt@example.com,123-456-7942,45402,33,Male,USB Keyboard,Electronics,30,15
+1061,45371,C058,P002,1,15,15,East,Madison Bailey,madison@example.com,123-456-7947,45427,27,Female,USB Keyboard,Electronics,30,15
+1066,45376,C063,P002,2,15,30,North,Chase Simmons,chase@example.com,123-456-7952,45453,30,Male,USB Keyboard,Electronics,30,15
+1071,45381,C068,P002,5,15,75,West,Sadie Watson,sadie@example.com,123-456-7957,45478,23,Female,USB Keyboard,Electronics,30,15
+1076,45386,C073,P002,1,15,15,South,Easton Ortiz,easton@example.com,123-456-7962,45505,30,Male,USB Keyboard,Electronics,30,15
+1081,45391,C078,P002,6,15,90,East,Stella Barnes,stella@example.com,123-456-7967,45529,28,Female,USB Keyboard,Electronics,30,15
+1086,45396,C083,P002,3,15,45,North,Xander Simmons,xander@example.com,123-456-7972,45555,31,Male,USB Keyboard,Electronics,30,15
+1091,45401,C088,P002,2,15,30,West,Kylie Cruz,kylie@example.com,123-456-7977,45580,26,Female,USB Keyboard,Electronics,30,15
+1096,45406,C093,P002,3,15,45,South,Ryder Adams,rydera@example.com,123-456-7982,45606,28,Male,USB Keyboard,Electronics,30,15
+1005,45313,C004,P004,5,20,100,West,Emily Davis,emily@example.com,123-456-7893,45129,30,Female,Laptop Stand,Accessories,25,20
+1010,45319,C005,P004,2,20,40,East,Michael Brown,michael@example.com,123-456-7894,45143,35,Male,Laptop Stand,Accessories,25,20
+1013,45323,C010,P004,1,20,20,East,Olivia Thomas,olivia@example.com,123-456-7899,45194,26,Female,Laptop Stand,Accessories,25,20
+1019,45329,C016,P004,3,20,60,East,Mia King,mia@example.com,123-456-7905,45224,25,Female,Laptop Stand,Accessories,25,20
+1023,45333,C020,P004,4,20,80,West,Amelia Scott,amelia@example.com,123-456-7909,45245,29,Female,Laptop Stand,Accessories,25,20
+1029,45339,C026,P004,5,20,100,East,Lily Evans,lily@example.com,123-456-7915,45275,23,Female,Laptop Stand,Accessories,25,20
+1033,45343,C030,P004,1,20,20,East,Abigail Stewart,abigail@example.com,123-456-7919,45293,28,Female,Laptop Stand,Accessories,25,20
+1039,45349,C036,P004,1,20,20,West,Violet Mitchell,violet@example.com,123-456-7925,45323,29,Female,Laptop Stand,Accessories,25,20
+1043,45353,C040,P004,2,20,40,West,Aria Watson,aria@example.com,123-456-7929,45342,30,Female,Laptop Stand,Accessories,25,20
+1049,45359,C046,P004,2,20,40,East,Addison Torres,addison@example.com,123-456-7935,45371,29,Female,Laptop Stand,Accessories,25,20
+1053,45363,C050,P004,6,20,120,East,Hannah Ramirez,hannah@example.com,123-456-7939,45387,24,Female,Laptop Stand,Accessories,25,20
+1059,45369,C056,P004,3,20,60,West,Lily Foster,lilyf@example.com,123-456-7945,45417,29,Female,Laptop Stand,Accessories,25,20
+1063,45373,C060,P004,5,20,100,West,Ella Price,ellap@example.com,123-456-7949,45437,24,Female,Laptop Stand,Accessories,25,20
+1069,45379,C066,P004,3,20,60,East,Zoey Russell,zoeyr@example.com,123-456-7955,45468,25,Female,Laptop Stand,Accessories,25,20
+1073,45383,C070,P004,4,20,80,East,Lillian Bennett,lillian@example.com,123-456-7959,45488,28,Female,Laptop Stand,Accessories,25,20
+1079,45389,C076,P004,2,20,40,West,Kinsley Collins,kinsley@example.com,123-456-7965,45519,25,Female,Laptop Stand,Accessories,25,20
+1083,45393,C080,P004,4,20,80,West,Rylee Foster,rylee@example.com,123-456-7969,45540,30,Female,Laptop Stand,Accessories,25,20
+1089,45399,C086,P004,4,20,80,East,Isabel Lopez,isabel@example.com,123-456-7975,45570,28,Female,Laptop Stand,Accessories,25,20
+1093,45403,C090,P004,6,20,120,East,Paisley Long,paisley@example.com,123-456-7979,45590,25,Female,Laptop Stand,Accessories,25,20
+1099,45409,C096,P004,1,20,20,West,Sadie Perry,sadiep@example.com,123-456-7985,45621,24,Female,Laptop Stand,Accessories,25,20
+1008,45316,C006,P005,1,30,30,North,Sarah Wilson,sarah@example.com,123-456-7895,45153,29,Female,Monitor,Electronics,15,30
+1015,45325,C012,P005,5,30,150,South,Sophia Clark,sophia@example.com,123-456-7901,45204,31,Female,Monitor,Electronics,15,30
+1020,45330,C017,P005,2,30,60,South,Noah Wright,noah@example.com,123-456-7906,45231,37,Male,Monitor,Electronics,15,30
+1025,45335,C022,P005,1,30,30,East,Harper Adams,harper@example.com,123-456-7911,45255,31,Female,Monitor,Electronics,15,30
+1030,45340,C027,P005,2,30,60,North,Elijah Collins,elijah@example.com,123-456-7916,45280,30,Male,Monitor,Electronics,15,30
+1035,45345,C032,P005,4,30,120,West,Emily Roberts,emilyr@example.com,123-456-7921,45301,30,Female,Monitor,Electronics,15,30
+1040,45350,C037,P005,6,30,180,South,Christopher Reed,chris@example.com,123-456-7926,45327,36,Male,Monitor,Electronics,15,30
+1045,45355,C042,P005,3,30,90,East,Layla Jenkins,layla@example.com,123-456-7931,45352,27,Female,Monitor,Electronics,15,30
+1050,45360,C047,P005,3,30,90,North,Owen Gray,owen@example.com,123-456-7936,45376,32,Male,Monitor,Electronics,15,30
+1055,45365,C052,P005,2,30,60,West,Samantha Powell,samantha@example.com,123-456-7941,45397,26,Female,Monitor,Electronics,15,30
+1060,45370,C057,P005,2,30,60,South,Gavin Long,gavin@example.com,123-456-7946,45422,28,Male,Monitor,Electronics,15,30
+1065,45375,C062,P005,3,30,90,East,Leah Adams,leaha@example.com,123-456-7951,45448,28,Female,Monitor,Electronics,15,30
+1070,45380,C067,P005,2,30,60,North,Julian Rivera,julian@example.com,123-456-7956,45474,37,Male,Monitor,Electronics,15,30
+1075,45385,C072,P005,2,30,60,West,Lucy Patterson,lucyp@example.com,123-456-7961,45498,26,Female,Monitor,Electronics,15,30
+1080,45390,C077,P005,3,30,90,South,Ryder Torres,ryder@example.com,123-456-7966,45524,35,Male,Monitor,Electronics,15,30
+1085,45395,C082,P005,5,30,150,East,Sophie Jenkins,sophiej@example.com,123-456-7971,45550,27,Female,Monitor,Electronics,15,30
+1090,45400,C087,P005,3,30,90,North,Eli James,eli@example.com,123-456-7976,45575,34,Male,Monitor,Electronics,15,30
+1095,45405,C092,P005,2,30,60,West,London Roberts,london@example.com,123-456-7981,45601,29,Female,Monitor,Electronics,15,30
+1100,45410,C097,P005,6,30,180,South,Peter Ross,peter@example.com,123-456-7986,45627,36,Male,Monitor,Electronics,15,30
